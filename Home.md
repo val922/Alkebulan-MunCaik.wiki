@@ -5,9 +5,9 @@
 
 # Content
 * [Environment Setup](https://github.com/val922/Alkebulan-MunCaik/wiki/Setup---Linux)
-* Basic Usage
-* Algorithms
-* Integration with Other Communications Protocols and Devices
-* Encryption and Data Protection
+* [Basic Usage](https://github.com/val922/Alkebulan-MunCaik/wiki/Basic-Usage)
+* [Algorithms](https://github.com/val922/Alkebulan-MunCaik/wiki/Algorithms)
+* [Seamless Integration](https://github.com/val922/Alkebulan-MunCaik/wiki/Seamless-Integration)
+* [Encryption and Data Protection](https://github.com/val922/Alkebulan-MunCaik/wiki/Encryption)
 * Benchmark
 * Best Practice
