@@ -1,1 +1,1 @@
-![MunCaik Logo](MunCaik/res/img/bruce.png)
+![](https://github.com/val922/MunCaik/blob/master/res/img/bruce.png)
