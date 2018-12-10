@@ -4,7 +4,7 @@
 **`Note`**, the listed protocols are not the ideal for handling our communications module but they are reasonably capable of proving the capabilities of our prototype and a reasonable stepping stone. There are more than 2 separate modules in the `src` code files that are integrated for the flawless operation of `MunCaik` and will continue to improve and increase in complexity, to ease the seamless usability on different platforms and environments.
 
 # Content
-* Setup
+* [Environment Setup](https://github.com/val922/Alkebulan-MunCaik/wiki/Setup---Linux)
 * Basic Usage
 * Algorithms
 * Integration with Other Communications Protocols and Devices
