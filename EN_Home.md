@@ -1,3 +1,3 @@
 # Introduction
 ***
-MunCaik is a fast, reliable and secure near-field communication protocol built ontop of internet protocols, TCP, UDP and SSL. Ideally each variation protocol is by requirement for the service requested by the client, TCP is for file transmissions that need to get confirmed for transfer, and utilized as a whole after transmission.
+MunCaik is a fast, reliable and secure near-field communication protocol built ontop of internet protocols, TCP, UDP and SSL. Ideally each variation protocol is by requirement for the service requested by the client, **TCP** is for file transmissions that need to get confirmed for transfer, and utilized as a whole after transmission, like a PDF file, a movie download. **UDP** is for those transmissions that need to be viewed as at and when the transmission is still alive, like a video/audio stream. Finally, the **SSL** is for web server, browser and mail-servers and clients. 
